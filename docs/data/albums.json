@@ -1,11 +1,11 @@
 {
   "albums": [
     {
-      "slug": "japan",
-      "name": "Japan",
-      "photoCount": 371,
+      "slug": "japan-2",
+      "name": "Japan 2",
+      "photoCount": 487,
       "firstDay": "2026-09-26",
-      "lastDay": "2026-11-23"
+      "lastDay": "2026-11-30"
     }
   ]
 }
