@@ -8,7 +8,7 @@ const ZOOMED_CLASS = 'is-zoomed';
 /**
  * Let an image be zoomed with the wheel, pinching or a double tap, and panned by dragging.
  * @param {HTMLImageElement} image Image to zoom.
- * @returns {{reset: function(): void, isZoomed: function(): boolean, wasGesture: function(): boolean}} Zoom controls.
+ * @returns {{reset: function(): void, isZoomed: function(): boolean}} Zoom controls.
  */
 export function enableZoom(image) {
   let scale = 1;
@@ -136,7 +136,6 @@ export function enableZoom(image) {
   return {
     reset,
     isZoomed: () => scale > 1,
-    wasGesture: () => gestureHappened,
   };
 }
 

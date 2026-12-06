@@ -2,14 +2,12 @@ import { formatCoordinates, formatDateTime } from './formatting.js';
 import { hasLocation } from './trip-summary.js';
 import { enableZoom } from './photo-zoom.js';
 
-const SWIPE_THRESHOLD_PX = 50;
-
 /**
  * Show photos one at a time in a full-screen viewer.
  * @param {HTMLDialogElement} dialog Viewer element with image, caption and step buttons.
  * @param {object[]} photos Published photos in viewing order.
  * @param {{onShowPhoto: function(string): void, onClose: function(string): void}} callbacks Reactions to the viewer.
- * @returns {{open: function(string): void, step: function(number): void}} Viewer controls.
+ * @returns {{open: function(string): void}} Viewer controls.
  */
 export function createLightbox(dialog, photos, { onShowPhoto, onClose }) {
   const figure = dialog.querySelector('[data-lightbox-figure]');
@@ -20,7 +18,6 @@ export function createLightbox(dialog, photos, { onShowPhoto, onClose }) {
   const previousButton = dialog.querySelector('[data-lightbox-step="-1"]');
   const nextButton = dialog.querySelector('[data-lightbox-step="1"]');
   let currentIndex = -1;
-  let swipeStartX = null;
   const zoom = enableZoom(image);
 
   function show(index) {
@@ -68,22 +65,12 @@ export function createLightbox(dialog, photos, { onShowPhoto, onClose }) {
     if (event.key === 'ArrowLeft') step(-1);
     if (event.key === 'ArrowRight') step(1);
   });
-  image.addEventListener('pointerdown', (event) => {
-    swipeStartX = event.clientX;
-  });
-  image.addEventListener('pointerup', (event) => {
-    if (swipeStartX === null) return;
-    const distance = event.clientX - swipeStartX;
-    swipeStartX = null;
-    if (zoom.isZoomed() || zoom.wasGesture()) return;
-    if (Math.abs(distance) >= SWIPE_THRESHOLD_PX) step(distance < 0 ? 1 : -1);
-  });
   dialog.addEventListener('close', () => {
     zoom.reset();
     if (currentIndex >= 0) onClose(photos[currentIndex].id);
   });
 
-  return { open, step };
+  return { open };
 }
 
 function preload(photo) {

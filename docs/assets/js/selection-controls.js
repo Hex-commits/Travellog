@@ -11,12 +11,11 @@ const SHORTEST_TIME_BETWEEN_WHEEL_STEPS_MS = 160;
 
 /**
  * Step the photo selection with the arrow keys and the mouse wheel instead of scrolling the page.
- * @param {{move: function(string): void, isViewerOpen: function(): boolean, stepViewer: function(number): void}}
- *   controls Selection mover, viewer state check and viewer stepper.
+ * @param {{move: function(string): void, isViewerOpen: function(): boolean}} controls Selection mover and viewer state check.
  */
-export function enableSelectionControls({ move, isViewerOpen, stepViewer }) {
+export function enableSelectionControls({ move, isViewerOpen }) {
   followArrowKeys(move, isViewerOpen);
-  followWheel(move, isViewerOpen, stepViewer);
+  followWheel(move, isViewerOpen);
 }
 
 function followArrowKeys(move, isViewerOpen) {
@@ -29,7 +28,7 @@ function followArrowKeys(move, isViewerOpen) {
   });
 }
 
-function followWheel(move, isViewerOpen, stepViewer) {
+function followWheel(move, isViewerOpen) {
   let collectedDistance = 0;
   let lastWheelAt = 0;
   let lastStepAt = 0;
@@ -38,6 +37,7 @@ function followWheel(move, isViewerOpen, stepViewer) {
     (event) => {
       if (event.ctrlKey || event.target.closest?.('.leaflet-container')) return;
       event.preventDefault();
+      if (isViewerOpen()) return;
       const now = performance.now();
       if (now - lastWheelAt > WHEEL_PAUSE_THAT_RESETS_MS) collectedDistance = 0;
       lastWheelAt = now;
@@ -48,11 +48,7 @@ function followWheel(move, isViewerOpen, stepViewer) {
       const downwards = collectedDistance > 0;
       collectedDistance = 0;
       lastStepAt = now;
-      if (isViewerOpen()) {
-        stepViewer(downwards ? 1 : -1);
-      } else {
-        move(downwards ? 'next' : 'previous');
-      }
+      move(downwards ? 'next' : 'previous');
     },
     { passive: false },
   );

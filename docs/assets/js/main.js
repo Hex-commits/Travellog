@@ -171,7 +171,6 @@ async function start() {
       if (targetPhotoId) selectPhoto(targetPhotoId);
     },
     isViewerOpen: () => lightboxElement.open,
-    stepViewer: (offset) => lightbox.step(offset),
   });
 }
 
