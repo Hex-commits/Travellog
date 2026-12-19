@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:47:26",
+  "generatedAt": "2026-12-19T23:41:53",
   "photos": [
     {
       "id": "5b6e22cf5184",
@@ -1342,14 +1342,14 @@
       "thumb": "photos/thumb/b7f12de51581.jpg"
     },
     {
-      "id": "a4ad1d214105",
+      "id": "a9431f64fe41",
       "takenAt": "2026-10-15T20:14:19",
       "latitude": 34.42086,
       "longitude": 132.71628,
       "width": 1520,
       "height": 2048,
-      "full": "photos/full/a4ad1d214105.jpg",
-      "thumb": "photos/thumb/a4ad1d214105.jpg"
+      "full": "photos/full/a9431f64fe41.jpg",
+      "thumb": "photos/thumb/a9431f64fe41.jpg"
     },
     {
       "id": "5b22a23a7662",
@@ -1362,14 +1362,14 @@
       "thumb": "photos/thumb/5b22a23a7662.jpg"
     },
     {
-      "id": "8ba4bd273b2c",
+      "id": "b74b1919a515",
       "takenAt": "2026-10-15T20:24:05",
       "latitude": 34.41322,
       "longitude": 132.71528,
       "width": 1170,
       "height": 2048,
-      "full": "photos/full/8ba4bd273b2c.jpg",
-      "thumb": "photos/thumb/8ba4bd273b2c.jpg"
+      "full": "photos/full/b74b1919a515.jpg",
+      "thumb": "photos/thumb/b74b1919a515.jpg"
     },
     {
       "id": "e36e831b4abe",
@@ -4870,6 +4870,1366 @@
       "height": 2048,
       "full": "photos/full/a9a0be876c52.jpg",
       "thumb": "photos/thumb/a9a0be876c52.jpg"
+    },
+    {
+      "id": "7d8044ea4e21",
+      "takenAt": "2026-12-04T10:03:29",
+      "latitude": 34.41063,
+      "longitude": 132.71616,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/7d8044ea4e21.jpg",
+      "thumb": "photos/thumb/7d8044ea4e21.jpg"
+    },
+    {
+      "id": "7c82141fead0",
+      "takenAt": "2026-12-04T13:58:21",
+      "latitude": 34.40012,
+      "longitude": 132.46891,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/7c82141fead0.jpg",
+      "thumb": "photos/thumb/7c82141fead0.jpg"
+    },
+    {
+      "id": "cb0901416b50",
+      "takenAt": "2026-12-04T14:12:35",
+      "latitude": 34.40099,
+      "longitude": 132.4676,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/cb0901416b50.jpg",
+      "thumb": "photos/thumb/cb0901416b50.jpg"
+    },
+    {
+      "id": "f512e9b0511d",
+      "takenAt": "2026-12-04T14:59:02",
+      "latitude": 34.39592,
+      "longitude": 132.45566,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/f512e9b0511d.jpg",
+      "thumb": "photos/thumb/f512e9b0511d.jpg"
+    },
+    {
+      "id": "de10ffe38910",
+      "takenAt": "2026-12-06T13:59:12",
+      "latitude": 34.41071,
+      "longitude": 132.71619,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/de10ffe38910.jpg",
+      "thumb": "photos/thumb/de10ffe38910.jpg"
+    },
+    {
+      "id": "ebfe15c64879",
+      "takenAt": "2026-12-06T13:59:15",
+      "latitude": 34.41062,
+      "longitude": 132.71624,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/ebfe15c64879.jpg",
+      "thumb": "photos/thumb/ebfe15c64879.jpg"
+    },
+    {
+      "id": "fcb7dfe38bb0",
+      "takenAt": "2026-12-06T13:59:27",
+      "latitude": 34.41063,
+      "longitude": 132.71624,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/fcb7dfe38bb0.jpg",
+      "thumb": "photos/thumb/fcb7dfe38bb0.jpg"
+    },
+    {
+      "id": "11a36134e094",
+      "takenAt": "2026-12-07T11:34:19",
+      "latitude": 34.43071,
+      "longitude": 132.74499,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/11a36134e094.jpg",
+      "thumb": "photos/thumb/11a36134e094.jpg"
+    },
+    {
+      "id": "ac0cc43f56e5",
+      "takenAt": "2026-12-07T11:35:48",
+      "latitude": 34.43046,
+      "longitude": 132.74597,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/ac0cc43f56e5.jpg",
+      "thumb": "photos/thumb/ac0cc43f56e5.jpg"
+    },
+    {
+      "id": "510a2761f3b1",
+      "takenAt": "2026-12-07T12:01:15",
+      "latitude": 34.43129,
+      "longitude": 132.74757,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/510a2761f3b1.jpg",
+      "thumb": "photos/thumb/510a2761f3b1.jpg"
+    },
+    {
+      "id": "34f26bf57b7b",
+      "takenAt": "2026-12-07T13:44:59",
+      "latitude": 34.40585,
+      "longitude": 133.19492,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/34f26bf57b7b.jpg",
+      "thumb": "photos/thumb/34f26bf57b7b.jpg"
+    },
+    {
+      "id": "e1130b73aedb",
+      "takenAt": "2026-12-07T14:18:55",
+      "latitude": 34.4077,
+      "longitude": 133.19787,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/e1130b73aedb.jpg",
+      "thumb": "photos/thumb/e1130b73aedb.jpg"
+    },
+    {
+      "id": "e2ed63e4c73e",
+      "takenAt": "2026-12-07T14:36:40",
+      "latitude": 34.40778,
+      "longitude": 133.19857,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/e2ed63e4c73e.jpg",
+      "thumb": "photos/thumb/e2ed63e4c73e.jpg"
+    },
+    {
+      "id": "5ca95e4cee63",
+      "takenAt": "2026-12-07T14:39:02",
+      "latitude": 34.40772,
+      "longitude": 133.19848,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/5ca95e4cee63.jpg",
+      "thumb": "photos/thumb/5ca95e4cee63.jpg"
+    },
+    {
+      "id": "a703653923d1",
+      "takenAt": "2026-12-07T15:09:54",
+      "latitude": 34.40777,
+      "longitude": 133.1985,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/a703653923d1.jpg",
+      "thumb": "photos/thumb/a703653923d1.jpg"
+    },
+    {
+      "id": "0abb98f29d99",
+      "takenAt": "2026-12-07T15:10:43",
+      "latitude": 34.40778,
+      "longitude": 133.1985,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/0abb98f29d99.jpg",
+      "thumb": "photos/thumb/0abb98f29d99.jpg"
+    },
+    {
+      "id": "62b0566cc6a7",
+      "takenAt": "2026-12-07T15:22:10",
+      "latitude": 34.4077,
+      "longitude": 133.19941,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/62b0566cc6a7.jpg",
+      "thumb": "photos/thumb/62b0566cc6a7.jpg"
+    },
+    {
+      "id": "d1fc8c18c490",
+      "takenAt": "2026-12-07T15:22:16",
+      "latitude": 34.40761,
+      "longitude": 133.19963,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/d1fc8c18c490.jpg",
+      "thumb": "photos/thumb/d1fc8c18c490.jpg"
+    },
+    {
+      "id": "ae4d5dfb1324",
+      "takenAt": "2026-12-13T15:26:54",
+      "latitude": 34.99403,
+      "longitude": 135.77966,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/ae4d5dfb1324.jpg",
+      "thumb": "photos/thumb/ae4d5dfb1324.jpg"
+    },
+    {
+      "id": "5e7777fd1648",
+      "takenAt": "2026-12-13T15:39:39",
+      "latitude": 34.99516,
+      "longitude": 135.7826,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/5e7777fd1648.jpg",
+      "thumb": "photos/thumb/5e7777fd1648.jpg"
+    },
+    {
+      "id": "286a5cf1c57a",
+      "takenAt": "2026-12-13T15:51:36",
+      "latitude": 34.99802,
+      "longitude": 135.78083,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/286a5cf1c57a.jpg",
+      "thumb": "photos/thumb/286a5cf1c57a.jpg"
+    },
+    {
+      "id": "8014c896c33a",
+      "takenAt": "2026-12-13T15:59:32",
+      "latitude": 34.99905,
+      "longitude": 135.7801,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/8014c896c33a.jpg",
+      "thumb": "photos/thumb/8014c896c33a.jpg"
+    },
+    {
+      "id": "051ccf03ad2d",
+      "takenAt": "2026-12-13T16:41:17",
+      "latitude": 34.99358,
+      "longitude": 135.76553,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/051ccf03ad2d.jpg",
+      "thumb": "photos/thumb/051ccf03ad2d.jpg"
+    },
+    {
+      "id": "77563e924788",
+      "takenAt": "2026-12-13T16:41:48",
+      "latitude": 34.99348,
+      "longitude": 135.76553,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/77563e924788.jpg",
+      "thumb": "photos/thumb/77563e924788.jpg"
+    },
+    {
+      "id": "7e56e0568440",
+      "takenAt": "2026-12-13T16:43:18",
+      "latitude": 34.99299,
+      "longitude": 135.76544,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/7e56e0568440.jpg",
+      "thumb": "photos/thumb/7e56e0568440.jpg"
+    },
+    {
+      "id": "687afead7ba0",
+      "takenAt": "2026-12-13T16:43:36",
+      "latitude": 34.99288,
+      "longitude": 135.7655,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/687afead7ba0.jpg",
+      "thumb": "photos/thumb/687afead7ba0.jpg"
+    },
+    {
+      "id": "e7a3f5e4e942",
+      "takenAt": "2026-12-13T21:10:25",
+      "latitude": 35.00181,
+      "longitude": 135.75962,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/e7a3f5e4e942.jpg",
+      "thumb": "photos/thumb/e7a3f5e4e942.jpg"
+    },
+    {
+      "id": "90146a817995",
+      "takenAt": "2026-12-14T11:56:07",
+      "latitude": 35.00048,
+      "longitude": 135.76248,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/90146a817995.jpg",
+      "thumb": "photos/thumb/90146a817995.jpg"
+    },
+    {
+      "id": "c0b6c539f9c5",
+      "takenAt": "2026-12-14T14:45:17",
+      "latitude": 35.00435,
+      "longitude": 135.76831,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/c0b6c539f9c5.jpg",
+      "thumb": "photos/thumb/c0b6c539f9c5.jpg"
+    },
+    {
+      "id": "3b2467de1f60",
+      "takenAt": "2026-12-14T14:45:22",
+      "latitude": 35.00435,
+      "longitude": 135.76833,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/3b2467de1f60.jpg",
+      "thumb": "photos/thumb/3b2467de1f60.jpg"
+    },
+    {
+      "id": "8ac360daa05f",
+      "takenAt": "2026-12-14T17:07:59",
+      "latitude": 35.00863,
+      "longitude": 135.76676,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/8ac360daa05f.jpg",
+      "thumb": "photos/thumb/8ac360daa05f.jpg"
+    },
+    {
+      "id": "d3d2e8ba475e",
+      "takenAt": "2026-12-14T17:17:58",
+      "latitude": 35.00663,
+      "longitude": 135.76493,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/d3d2e8ba475e.jpg",
+      "thumb": "photos/thumb/d3d2e8ba475e.jpg"
+    },
+    {
+      "id": "34a684741ceb",
+      "takenAt": "2026-12-14T18:10:22",
+      "latitude": 35.00419,
+      "longitude": 135.76094,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/34a684741ceb.jpg",
+      "thumb": "photos/thumb/34a684741ceb.jpg"
+    },
+    {
+      "id": "4636435d7721",
+      "takenAt": "2026-12-15T06:57:29",
+      "latitude": 34.99896,
+      "longitude": 135.76955,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/4636435d7721.jpg",
+      "thumb": "photos/thumb/4636435d7721.jpg"
+    },
+    {
+      "id": "9b6bc1306e5d",
+      "takenAt": "2026-12-15T06:59:06",
+      "latitude": 34.99987,
+      "longitude": 135.77003,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/9b6bc1306e5d.jpg",
+      "thumb": "photos/thumb/9b6bc1306e5d.jpg"
+    },
+    {
+      "id": "15a12b8419f8",
+      "takenAt": "2026-12-15T07:13:47",
+      "latitude": 35.00353,
+      "longitude": 135.77841,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/15a12b8419f8.jpg",
+      "thumb": "photos/thumb/15a12b8419f8.jpg"
+    },
+    {
+      "id": "8e5ad6f1b79f",
+      "takenAt": "2026-12-15T07:14:49",
+      "latitude": 35.00343,
+      "longitude": 135.77895,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/8e5ad6f1b79f.jpg",
+      "thumb": "photos/thumb/8e5ad6f1b79f.jpg"
+    },
+    {
+      "id": "eb27ede56dd0",
+      "takenAt": "2026-12-15T07:17:08",
+      "latitude": 35.00356,
+      "longitude": 135.78076,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/eb27ede56dd0.jpg",
+      "thumb": "photos/thumb/eb27ede56dd0.jpg"
+    },
+    {
+      "id": "8c1098957bff",
+      "takenAt": "2026-12-15T07:18:18",
+      "latitude": 35.00348,
+      "longitude": 135.78146,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/8c1098957bff.jpg",
+      "thumb": "photos/thumb/8c1098957bff.jpg"
+    },
+    {
+      "id": "d69bdf300f68",
+      "takenAt": "2026-12-15T07:19:23",
+      "latitude": 35.00345,
+      "longitude": 135.78179,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/d69bdf300f68.jpg",
+      "thumb": "photos/thumb/d69bdf300f68.jpg"
+    },
+    {
+      "id": "0ffe92b58e36",
+      "takenAt": "2026-12-15T07:57:59",
+      "latitude": 35.00666,
+      "longitude": 135.77565,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/0ffe92b58e36.jpg",
+      "thumb": "photos/thumb/0ffe92b58e36.jpg"
+    },
+    {
+      "id": "a31388c040fd",
+      "takenAt": "2026-12-15T07:59:31",
+      "latitude": 35.00633,
+      "longitude": 135.775,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/a31388c040fd.jpg",
+      "thumb": "photos/thumb/a31388c040fd.jpg"
+    },
+    {
+      "id": "9b9fbb6f7835",
+      "takenAt": "2026-12-15T07:59:38",
+      "latitude": 35.00629,
+      "longitude": 135.77496,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/9b9fbb6f7835.jpg",
+      "thumb": "photos/thumb/9b9fbb6f7835.jpg"
+    },
+    {
+      "id": "972e0678490a",
+      "takenAt": "2026-12-15T08:00:19",
+      "latitude": 35.00634,
+      "longitude": 135.77475,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/972e0678490a.jpg",
+      "thumb": "photos/thumb/972e0678490a.jpg"
+    },
+    {
+      "id": "79dc98f43501",
+      "takenAt": "2026-12-15T08:04:25",
+      "latitude": 35.00571,
+      "longitude": 135.7745,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/79dc98f43501.jpg",
+      "thumb": "photos/thumb/79dc98f43501.jpg"
+    },
+    {
+      "id": "48481334bc77",
+      "takenAt": "2026-12-15T08:04:53",
+      "latitude": 35.0056,
+      "longitude": 135.77448,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/48481334bc77.jpg",
+      "thumb": "photos/thumb/48481334bc77.jpg"
+    },
+    {
+      "id": "75bfd268a97f",
+      "takenAt": "2026-12-15T08:05:41",
+      "latitude": 35.00561,
+      "longitude": 135.77377,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/75bfd268a97f.jpg",
+      "thumb": "photos/thumb/75bfd268a97f.jpg"
+    },
+    {
+      "id": "ed9a6ac8f30d",
+      "takenAt": "2026-12-15T08:07:15",
+      "latitude": 35.00555,
+      "longitude": 135.77361,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/ed9a6ac8f30d.jpg",
+      "thumb": "photos/thumb/ed9a6ac8f30d.jpg"
+    },
+    {
+      "id": "28324b99d993",
+      "takenAt": "2026-12-15T08:10:07",
+      "latitude": 35.00552,
+      "longitude": 135.77364,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/28324b99d993.jpg",
+      "thumb": "photos/thumb/28324b99d993.jpg"
+    },
+    {
+      "id": "9871b05b7706",
+      "takenAt": "2026-12-15T08:17:59",
+      "latitude": 35.00542,
+      "longitude": 135.77231,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/9871b05b7706.jpg",
+      "thumb": "photos/thumb/9871b05b7706.jpg"
+    },
+    {
+      "id": "4699fd4a9627",
+      "takenAt": "2026-12-15T08:20:14",
+      "latitude": 35.00396,
+      "longitude": 135.77223,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/4699fd4a9627.jpg",
+      "thumb": "photos/thumb/4699fd4a9627.jpg"
+    },
+    {
+      "id": "69565c99d7c8",
+      "takenAt": "2026-12-15T08:21:01",
+      "latitude": 35.00391,
+      "longitude": 135.77176,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/69565c99d7c8.jpg",
+      "thumb": "photos/thumb/69565c99d7c8.jpg"
+    },
+    {
+      "id": "bbdfb9f84ece",
+      "takenAt": "2026-12-15T08:21:47",
+      "latitude": 35.00386,
+      "longitude": 135.77136,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/bbdfb9f84ece.jpg",
+      "thumb": "photos/thumb/bbdfb9f84ece.jpg"
+    },
+    {
+      "id": "722cc4724670",
+      "takenAt": "2026-12-15T08:23:32",
+      "latitude": 35.00456,
+      "longitude": 135.77115,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/722cc4724670.jpg",
+      "thumb": "photos/thumb/722cc4724670.jpg"
+    },
+    {
+      "id": "fc0c8d1d31f9",
+      "takenAt": "2026-12-15T08:26:30",
+      "latitude": 35.00622,
+      "longitude": 135.77105,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/fc0c8d1d31f9.jpg",
+      "thumb": "photos/thumb/fc0c8d1d31f9.jpg"
+    },
+    {
+      "id": "38d536236bbc",
+      "takenAt": "2026-12-15T08:27:19",
+      "latitude": 35.00724,
+      "longitude": 135.77103,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/38d536236bbc.jpg",
+      "thumb": "photos/thumb/38d536236bbc.jpg"
+    },
+    {
+      "id": "63604686b8c0",
+      "takenAt": "2026-12-15T08:29:30",
+      "latitude": 35.00803,
+      "longitude": 135.77037,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/63604686b8c0.jpg",
+      "thumb": "photos/thumb/63604686b8c0.jpg"
+    },
+    {
+      "id": "f641d2eca8fd",
+      "takenAt": "2026-12-15T08:30:48",
+      "latitude": 35.00871,
+      "longitude": 135.77034,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/f641d2eca8fd.jpg",
+      "thumb": "photos/thumb/f641d2eca8fd.jpg"
+    },
+    {
+      "id": "f8a5f3021b95",
+      "takenAt": "2026-12-15T08:31:38",
+      "latitude": 35.00907,
+      "longitude": 135.77038,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/f8a5f3021b95.jpg",
+      "thumb": "photos/thumb/f8a5f3021b95.jpg"
+    },
+    {
+      "id": "a408da18ad27",
+      "takenAt": "2026-12-15T08:34:49",
+      "latitude": 35.01174,
+      "longitude": 135.77039,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/a408da18ad27.jpg",
+      "thumb": "photos/thumb/a408da18ad27.jpg"
+    },
+    {
+      "id": "a042a2de1cb8",
+      "takenAt": "2026-12-15T08:35:34",
+      "latitude": 35.01221,
+      "longitude": 135.77046,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/a042a2de1cb8.jpg",
+      "thumb": "photos/thumb/a042a2de1cb8.jpg"
+    },
+    {
+      "id": "f44624cf65da",
+      "takenAt": "2026-12-15T08:39:36",
+      "latitude": 35.01327,
+      "longitude": 135.76919,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/f44624cf65da.jpg",
+      "thumb": "photos/thumb/f44624cf65da.jpg"
+    },
+    {
+      "id": "f9817de70935",
+      "takenAt": "2026-12-15T08:39:48",
+      "latitude": 35.01328,
+      "longitude": 135.76918,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/f9817de70935.jpg",
+      "thumb": "photos/thumb/f9817de70935.jpg"
+    },
+    {
+      "id": "ceecc1b06b84",
+      "takenAt": "2026-12-15T09:11:07",
+      "latitude": 35.01994,
+      "longitude": 135.76566,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/ceecc1b06b84.jpg",
+      "thumb": "photos/thumb/ceecc1b06b84.jpg"
+    },
+    {
+      "id": "e84b0f015754",
+      "takenAt": "2026-12-15T09:12:27",
+      "latitude": 35.01994,
+      "longitude": 135.76453,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/e84b0f015754.jpg",
+      "thumb": "photos/thumb/e84b0f015754.jpg"
+    },
+    {
+      "id": "1fec16cc32cf",
+      "takenAt": "2026-12-15T09:12:50",
+      "latitude": 35.01996,
+      "longitude": 135.76436,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/1fec16cc32cf.jpg",
+      "thumb": "photos/thumb/1fec16cc32cf.jpg"
+    },
+    {
+      "id": "3134d25b13ba",
+      "takenAt": "2026-12-15T09:14:00",
+      "latitude": 35.01993,
+      "longitude": 135.76411,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/3134d25b13ba.jpg",
+      "thumb": "photos/thumb/3134d25b13ba.jpg"
+    },
+    {
+      "id": "5273a260dadf",
+      "takenAt": "2026-12-15T09:18:01",
+      "latitude": 35.02293,
+      "longitude": 135.76391,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/5273a260dadf.jpg",
+      "thumb": "photos/thumb/5273a260dadf.jpg"
+    },
+    {
+      "id": "b9700f98c777",
+      "takenAt": "2026-12-15T09:40:15",
+      "latitude": 35.02514,
+      "longitude": 135.76209,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/b9700f98c777.jpg",
+      "thumb": "photos/thumb/b9700f98c777.jpg"
+    },
+    {
+      "id": "cfbbe3fd811a",
+      "takenAt": "2026-12-15T09:43:22",
+      "latitude": 35.02457,
+      "longitude": 135.76274,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/cfbbe3fd811a.jpg",
+      "thumb": "photos/thumb/cfbbe3fd811a.jpg"
+    },
+    {
+      "id": "b3ce9cfe5856",
+      "takenAt": "2026-12-15T09:43:45",
+      "latitude": 35.02446,
+      "longitude": 135.76281,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/b3ce9cfe5856.jpg",
+      "thumb": "photos/thumb/b3ce9cfe5856.jpg"
+    },
+    {
+      "id": "27b2327220a6",
+      "takenAt": "2026-12-15T09:45:48",
+      "latitude": 35.02506,
+      "longitude": 135.76313,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/27b2327220a6.jpg",
+      "thumb": "photos/thumb/27b2327220a6.jpg"
+    },
+    {
+      "id": "becb599e2536",
+      "takenAt": "2026-12-15T09:46:07",
+      "latitude": 35.02507,
+      "longitude": 135.76311,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/becb599e2536.jpg",
+      "thumb": "photos/thumb/becb599e2536.jpg"
+    },
+    {
+      "id": "bf98f5ffebfd",
+      "takenAt": "2026-12-15T09:46:50",
+      "latitude": 35.02525,
+      "longitude": 135.76311,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/bf98f5ffebfd.jpg",
+      "thumb": "photos/thumb/bf98f5ffebfd.jpg"
+    },
+    {
+      "id": "f244496cb5b2",
+      "takenAt": "2026-12-15T09:47:10",
+      "latitude": 35.02531,
+      "longitude": 135.76308,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/f244496cb5b2.jpg",
+      "thumb": "photos/thumb/f244496cb5b2.jpg"
+    },
+    {
+      "id": "949182cef381",
+      "takenAt": "2026-12-15T09:47:33",
+      "latitude": 35.02546,
+      "longitude": 135.76306,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/949182cef381.jpg",
+      "thumb": "photos/thumb/949182cef381.jpg"
+    },
+    {
+      "id": "87eb10897511",
+      "takenAt": "2026-12-15T09:51:23",
+      "latitude": 35.02506,
+      "longitude": 135.76211,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/87eb10897511.jpg",
+      "thumb": "photos/thumb/87eb10897511.jpg"
+    },
+    {
+      "id": "4e66fa816ead",
+      "takenAt": "2026-12-15T09:55:57",
+      "latitude": 35.02633,
+      "longitude": 135.76071,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/4e66fa816ead.jpg",
+      "thumb": "photos/thumb/4e66fa816ead.jpg"
+    },
+    {
+      "id": "6846a8006aac",
+      "takenAt": "2026-12-15T10:03:51",
+      "latitude": 35.02525,
+      "longitude": 135.76077,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/6846a8006aac.jpg",
+      "thumb": "photos/thumb/6846a8006aac.jpg"
+    },
+    {
+      "id": "77a418dbe82d",
+      "takenAt": "2026-12-15T10:07:41",
+      "latitude": 35.02304,
+      "longitude": 135.76076,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/77a418dbe82d.jpg",
+      "thumb": "photos/thumb/77a418dbe82d.jpg"
+    },
+    {
+      "id": "0023f6819bbc",
+      "takenAt": "2026-12-15T10:07:46",
+      "latitude": 35.02305,
+      "longitude": 135.76077,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/0023f6819bbc.jpg",
+      "thumb": "photos/thumb/0023f6819bbc.jpg"
+    },
+    {
+      "id": "2855a28b0498",
+      "takenAt": "2026-12-15T10:11:42",
+      "latitude": 35.02029,
+      "longitude": 135.76078,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/2855a28b0498.jpg",
+      "thumb": "photos/thumb/2855a28b0498.jpg"
+    },
+    {
+      "id": "e04236b5e925",
+      "takenAt": "2026-12-15T10:12:57",
+      "latitude": 35.01973,
+      "longitude": 135.76071,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/e04236b5e925.jpg",
+      "thumb": "photos/thumb/e04236b5e925.jpg"
+    },
+    {
+      "id": "9142beb984af",
+      "takenAt": "2026-12-15T10:16:20",
+      "latitude": 35.01854,
+      "longitude": 135.76117,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/9142beb984af.jpg",
+      "thumb": "photos/thumb/9142beb984af.jpg"
+    },
+    {
+      "id": "6383913c6c4e",
+      "takenAt": "2026-12-15T10:20:56",
+      "latitude": 35.01762,
+      "longitude": 135.76143,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/6383913c6c4e.jpg",
+      "thumb": "photos/thumb/6383913c6c4e.jpg"
+    },
+    {
+      "id": "262b07886117",
+      "takenAt": "2026-12-16T10:52:30",
+      "latitude": 34.99656,
+      "longitude": 135.7676,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/262b07886117.jpg",
+      "thumb": "photos/thumb/262b07886117.jpg"
+    },
+    {
+      "id": "e747c469a675",
+      "takenAt": "2026-12-16T10:53:05",
+      "latitude": 34.99677,
+      "longitude": 135.76764,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/e747c469a675.jpg",
+      "thumb": "photos/thumb/e747c469a675.jpg"
+    },
+    {
+      "id": "8117c3fdf5de",
+      "takenAt": "2026-12-16T11:02:06",
+      "latitude": 35.00266,
+      "longitude": 135.77047,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/8117c3fdf5de.jpg",
+      "thumb": "photos/thumb/8117c3fdf5de.jpg"
+    },
+    {
+      "id": "141831681b46",
+      "takenAt": "2026-12-16T11:02:32",
+      "latitude": 35.00263,
+      "longitude": 135.7704,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/141831681b46.jpg",
+      "thumb": "photos/thumb/141831681b46.jpg"
+    },
+    {
+      "id": "fe852d63f9df",
+      "takenAt": "2026-12-16T11:03:36",
+      "latitude": 35.0033,
+      "longitude": 135.77075,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/fe852d63f9df.jpg",
+      "thumb": "photos/thumb/fe852d63f9df.jpg"
+    },
+    {
+      "id": "4643cae56bd6",
+      "takenAt": "2026-12-16T11:08:38",
+      "latitude": 35.0045,
+      "longitude": 135.77134,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/4643cae56bd6.jpg",
+      "thumb": "photos/thumb/4643cae56bd6.jpg"
+    },
+    {
+      "id": "f2f09e017c5a",
+      "takenAt": "2026-12-16T11:08:45",
+      "latitude": 35.00466,
+      "longitude": 135.77135,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/f2f09e017c5a.jpg",
+      "thumb": "photos/thumb/f2f09e017c5a.jpg"
+    },
+    {
+      "id": "dbdd3c421e39",
+      "takenAt": "2026-12-16T11:11:01",
+      "latitude": 35.00599,
+      "longitude": 135.77145,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/dbdd3c421e39.jpg",
+      "thumb": "photos/thumb/dbdd3c421e39.jpg"
+    },
+    {
+      "id": "74cfe05cabe5",
+      "takenAt": "2026-12-16T11:17:51",
+      "latitude": 35.01084,
+      "longitude": 135.77128,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/74cfe05cabe5.jpg",
+      "thumb": "photos/thumb/74cfe05cabe5.jpg"
+    },
+    {
+      "id": "c64de7cf33ed",
+      "takenAt": "2026-12-16T12:42:14",
+      "latitude": 35.01583,
+      "longitude": 135.79578,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/c64de7cf33ed.jpg",
+      "thumb": "photos/thumb/c64de7cf33ed.jpg"
+    },
+    {
+      "id": "2545d74d718c",
+      "takenAt": "2026-12-16T12:46:08",
+      "latitude": 35.01741,
+      "longitude": 135.79591,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/2545d74d718c.jpg",
+      "thumb": "photos/thumb/2545d74d718c.jpg"
+    },
+    {
+      "id": "ce03421d26b2",
+      "takenAt": "2026-12-16T12:51:21",
+      "latitude": 35.01866,
+      "longitude": 135.7947,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/ce03421d26b2.jpg",
+      "thumb": "photos/thumb/ce03421d26b2.jpg"
+    },
+    {
+      "id": "0cf12ae4c37a",
+      "takenAt": "2026-12-16T13:55:09",
+      "latitude": 35.02749,
+      "longitude": 135.79433,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/0cf12ae4c37a.jpg",
+      "thumb": "photos/thumb/0cf12ae4c37a.jpg"
+    },
+    {
+      "id": "31b82ffe8e51",
+      "takenAt": "2026-12-16T13:55:19",
+      "latitude": 35.02749,
+      "longitude": 135.79433,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/31b82ffe8e51.jpg",
+      "thumb": "photos/thumb/31b82ffe8e51.jpg"
+    },
+    {
+      "id": "4baf94635aad",
+      "takenAt": "2026-12-16T14:20:09",
+      "latitude": 35.02937,
+      "longitude": 135.77223,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/4baf94635aad.jpg",
+      "thumb": "photos/thumb/4baf94635aad.jpg"
+    },
+    {
+      "id": "2bfaf6cd646d",
+      "takenAt": "2026-12-16T14:46:51",
+      "latitude": 35.02403,
+      "longitude": 135.77108,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/2bfaf6cd646d.jpg",
+      "thumb": "photos/thumb/2bfaf6cd646d.jpg"
+    },
+    {
+      "id": "2eddf88f2cbe",
+      "takenAt": "2026-12-16T14:47:05",
+      "latitude": 35.02403,
+      "longitude": 135.77106,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/2eddf88f2cbe.jpg",
+      "thumb": "photos/thumb/2eddf88f2cbe.jpg"
+    },
+    {
+      "id": "691b4549533f",
+      "takenAt": "2026-12-16T14:47:07",
+      "latitude": 35.02403,
+      "longitude": 135.77106,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/691b4549533f.jpg",
+      "thumb": "photos/thumb/691b4549533f.jpg"
+    },
+    {
+      "id": "178c55490c6e",
+      "takenAt": "2026-12-16T14:47:10",
+      "latitude": 35.02403,
+      "longitude": 135.77106,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/178c55490c6e.jpg",
+      "thumb": "photos/thumb/178c55490c6e.jpg"
+    },
+    {
+      "id": "7aa53ee924a3",
+      "takenAt": "2026-12-16T14:47:23",
+      "latitude": 35.02405,
+      "longitude": 135.77106,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/7aa53ee924a3.jpg",
+      "thumb": "photos/thumb/7aa53ee924a3.jpg"
+    },
+    {
+      "id": "3552e9b28d4a",
+      "takenAt": "2026-12-17T18:01:40",
+      "latitude": 35.00251,
+      "longitude": 135.76403,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/3552e9b28d4a.jpg",
+      "thumb": "photos/thumb/3552e9b28d4a.jpg"
+    },
+    {
+      "id": "0853bef6b8bb",
+      "takenAt": "2026-12-18T11:08:25",
+      "latitude": 34.9958,
+      "longitude": 135.76823,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/0853bef6b8bb.jpg",
+      "thumb": "photos/thumb/0853bef6b8bb.jpg"
+    },
+    {
+      "id": "818158ae97c0",
+      "takenAt": "2026-12-18T11:08:53",
+      "latitude": 34.99603,
+      "longitude": 135.76835,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/818158ae97c0.jpg",
+      "thumb": "photos/thumb/818158ae97c0.jpg"
+    },
+    {
+      "id": "9a07457eb114",
+      "takenAt": "2026-12-18T11:11:30",
+      "latitude": 34.99782,
+      "longitude": 135.76903,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/9a07457eb114.jpg",
+      "thumb": "photos/thumb/9a07457eb114.jpg"
+    },
+    {
+      "id": "58cbd5d19731",
+      "takenAt": "2026-12-18T12:00:29",
+      "latitude": 35.02609,
+      "longitude": 135.77201,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/58cbd5d19731.jpg",
+      "thumb": "photos/thumb/58cbd5d19731.jpg"
+    },
+    {
+      "id": "ef051f13fdee",
+      "takenAt": "2026-12-18T12:03:40",
+      "latitude": 35.02917,
+      "longitude": 135.77222,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/ef051f13fdee.jpg",
+      "thumb": "photos/thumb/ef051f13fdee.jpg"
+    },
+    {
+      "id": "ce2bb83125ee",
+      "takenAt": "2026-12-18T12:04:35",
+      "latitude": 35.02982,
+      "longitude": 135.77236,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/ce2bb83125ee.jpg",
+      "thumb": "photos/thumb/ce2bb83125ee.jpg"
+    },
+    {
+      "id": "45fa71272328",
+      "takenAt": "2026-12-18T12:05:34",
+      "latitude": 35.03047,
+      "longitude": 135.77256,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/45fa71272328.jpg",
+      "thumb": "photos/thumb/45fa71272328.jpg"
+    },
+    {
+      "id": "fd203f7144ba",
+      "takenAt": "2026-12-18T12:50:48",
+      "latitude": 35.11401,
+      "longitude": 135.77314,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/fd203f7144ba.jpg",
+      "thumb": "photos/thumb/fd203f7144ba.jpg"
+    },
+    {
+      "id": "4d810459425f",
+      "takenAt": "2026-12-18T12:50:52",
+      "latitude": 35.11402,
+      "longitude": 135.77314,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/4d810459425f.jpg",
+      "thumb": "photos/thumb/4d810459425f.jpg"
+    },
+    {
+      "id": "5ab712176c58",
+      "takenAt": "2026-12-18T12:50:58",
+      "latitude": 35.114,
+      "longitude": 135.77312,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/5ab712176c58.jpg",
+      "thumb": "photos/thumb/5ab712176c58.jpg"
+    },
+    {
+      "id": "e79e765f8e5f",
+      "takenAt": "2026-12-18T13:02:34",
+      "latitude": 35.11684,
+      "longitude": 135.77118,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/e79e765f8e5f.jpg",
+      "thumb": "photos/thumb/e79e765f8e5f.jpg"
+    },
+    {
+      "id": "7a80c33c9ed8",
+      "takenAt": "2026-12-18T13:10:25",
+      "latitude": 35.1176,
+      "longitude": 135.77124,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/7a80c33c9ed8.jpg",
+      "thumb": "photos/thumb/7a80c33c9ed8.jpg"
+    },
+    {
+      "id": "30933bdd3e81",
+      "takenAt": "2026-12-18T13:16:25",
+      "latitude": 35.11781,
+      "longitude": 135.7707,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/30933bdd3e81.jpg",
+      "thumb": "photos/thumb/30933bdd3e81.jpg"
+    },
+    {
+      "id": "699b85f66299",
+      "takenAt": "2026-12-18T13:17:37",
+      "latitude": 35.11794,
+      "longitude": 135.77121,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/699b85f66299.jpg",
+      "thumb": "photos/thumb/699b85f66299.jpg"
+    },
+    {
+      "id": "95ea74d56936",
+      "takenAt": "2026-12-18T13:29:47",
+      "latitude": 35.11403,
+      "longitude": 135.77314,
+      "width": 2048,
+      "height": 1536,
+      "full": "photos/full/95ea74d56936.jpg",
+      "thumb": "photos/thumb/95ea74d56936.jpg"
+    },
+    {
+      "id": "a742e93d053e",
+      "takenAt": "2026-12-18T13:30:10",
+      "latitude": 35.1141,
+      "longitude": 135.77298,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/a742e93d053e.jpg",
+      "thumb": "photos/thumb/a742e93d053e.jpg"
+    },
+    {
+      "id": "57365aa67987",
+      "takenAt": "2026-12-18T13:30:34",
+      "latitude": 35.11418,
+      "longitude": 135.77289,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/57365aa67987.jpg",
+      "thumb": "photos/thumb/57365aa67987.jpg"
+    },
+    {
+      "id": "34e0f147c2d1",
+      "takenAt": "2026-12-18T13:35:38",
+      "latitude": 35.11567,
+      "longitude": 135.77459,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/34e0f147c2d1.jpg",
+      "thumb": "photos/thumb/34e0f147c2d1.jpg"
+    },
+    {
+      "id": "db9b4162a06d",
+      "takenAt": "2026-12-18T13:36:10",
+      "latitude": 35.11594,
+      "longitude": 135.77484,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/db9b4162a06d.jpg",
+      "thumb": "photos/thumb/db9b4162a06d.jpg"
+    },
+    {
+      "id": "46cc3a6d592f",
+      "takenAt": "2026-12-18T13:36:15",
+      "latitude": 35.11599,
+      "longitude": 135.77476,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/46cc3a6d592f.jpg",
+      "thumb": "photos/thumb/46cc3a6d592f.jpg"
+    },
+    {
+      "id": "6466a414d676",
+      "takenAt": "2026-12-18T13:40:29",
+      "latitude": 35.11885,
+      "longitude": 135.77623,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/6466a414d676.jpg",
+      "thumb": "photos/thumb/6466a414d676.jpg"
+    },
+    {
+      "id": "97c81a2dd9f5",
+      "takenAt": "2026-12-18T13:44:41",
+      "latitude": 35.11792,
+      "longitude": 135.77555,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/97c81a2dd9f5.jpg",
+      "thumb": "photos/thumb/97c81a2dd9f5.jpg"
+    },
+    {
+      "id": "22b9b6f4edb4",
+      "takenAt": "2026-12-18T13:44:43",
+      "latitude": 35.11791,
+      "longitude": 135.77555,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/22b9b6f4edb4.jpg",
+      "thumb": "photos/thumb/22b9b6f4edb4.jpg"
+    },
+    {
+      "id": "cccb81dafa3f",
+      "takenAt": "2026-12-18T13:47:12",
+      "latitude": 35.11644,
+      "longitude": 135.77498,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/cccb81dafa3f.jpg",
+      "thumb": "photos/thumb/cccb81dafa3f.jpg"
+    },
+    {
+      "id": "75567431fc40",
+      "takenAt": "2026-12-18T13:47:21",
+      "latitude": 35.11641,
+      "longitude": 135.77496,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/75567431fc40.jpg",
+      "thumb": "photos/thumb/75567431fc40.jpg"
+    },
+    {
+      "id": "e891478b693c",
+      "takenAt": "2026-12-18T14:51:55",
+      "latitude": 35.03048,
+      "longitude": 135.77242,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/e891478b693c.jpg",
+      "thumb": "photos/thumb/e891478b693c.jpg"
+    },
+    {
+      "id": "994af386571f",
+      "takenAt": "2026-12-18T14:52:00",
+      "latitude": 35.03048,
+      "longitude": 135.77243,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/994af386571f.jpg",
+      "thumb": "photos/thumb/994af386571f.jpg"
+    },
+    {
+      "id": "724eb0272118",
+      "takenAt": "2026-12-18T16:01:20",
+      "latitude": 35.01498,
+      "longitude": 135.76719,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/724eb0272118.jpg",
+      "thumb": "photos/thumb/724eb0272118.jpg"
+    },
+    {
+      "id": "195709181167",
+      "takenAt": "2026-12-18T16:08:42",
+      "latitude": 35.01382,
+      "longitude": 135.76718,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/195709181167.jpg",
+      "thumb": "photos/thumb/195709181167.jpg"
+    },
+    {
+      "id": "42573986bdca",
+      "takenAt": "2026-12-18T18:30:01",
+      "latitude": 34.99699,
+      "longitude": 135.76765,
+      "width": 1536,
+      "height": 2048,
+      "full": "photos/full/42573986bdca.jpg",
+      "thumb": "photos/thumb/42573986bdca.jpg"
     }
   ]
 }
